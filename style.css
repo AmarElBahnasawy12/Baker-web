@@ -1,0 +1,348 @@
+/* body{
+    background-color:#00FF00;
+} */
+ *{
+
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+ }
+ header{
+    background-image: url(drew-coffman-1872.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    overflow: auto;    
+ }
+ nav ul{
+    list-style-type: none;
+    background-color: aqua;
+ }
+ nav ul li{
+    padding: 10px;
+    float: right;
+    color: aliceblue;
+    font-size: 30px;
+ }
+ .itemh{
+    text-align: center;
+    margin:auto;
+    width: 100%;
+    margin-top: 200px;
+    color: aliceblue;
+
+ }
+ h1{
+      font-family: "Alegreya", serif;
+      height: 60px;
+      font-size: 40px;
+      
+
+ }
+ p{
+      font-family: "Alegreya Sans", sans-serif;
+      font-size: 25px;
+
+ }
+
+ button,.putton{
+    padding: 15px 30px;
+    font-size: 18px;
+ }
+.lear{
+    background-color: rgb(215, 215, 184);
+}
+/* where */
+.li_where ul{
+    list-style-type: none;
+    /* background-color: aqua; */
+    
+}
+.li_where ul li{
+    
+    color:rgb(238, 244, 249);
+    padding: 15px;
+    float: right;
+    font-family: "Alegreya", serif;
+    font-size: 20px;
+    height: 20px;
+
+}
+ .where{
+    display: flex;
+    margin-top: 50px;
+   
+    width: 100%;
+} 
+
+.img_wher{
+    border: 50px rgb(255, 255, 255) double;
+    width: 33%;
+}
+img{
+    width: 97%;
+
+}
+h3{
+    font-size: 30px;
+    margin-bottom: 20px;
+    width: 40%;
+    margin-top: 50px;
+}
+.about{
+        margin-top: 50px;
+
+}
+
+pre{
+    margin-bottom: 20px;
+     font-family: "Alegreya Sans", sans-serif;
+    
+    
+}
+.li_where {
+    margin-bottom: 15px;
+    font-size: 20px;
+    padding-left: 30px;
+    display: block;
+    color: black;
+    list-style-type: none;
+     font-family: "Alegreya Sans", sans-serif;
+
+}
+.ourlo{
+    background-color: rgb(248, 247, 247);
+    margin-top: 50px;
+    
+   display: flex;
+    width: 100%;
+
+
+}
+.ourlocation{
+    width: 97%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+
+}
+.text{
+    width: 50%;
+        
+
+}
+/* our Baking */
+.Baking{
+      margin:auto;
+    width: 90%;
+    
+    padding: 80px ;
+    text-align: center;
+}
+.Baking h4{
+    font-size: 50px;
+  
+}
+.Bak{
+    
+    text-align: center;
+    
+    float: right;
+    
+}
+.ourBak{
+    text-align: center;
+    
+  margin-bottom:150px;
+    height: 14px;
+    width: 100%;
+    margin-top: ;
+}
+
+.Baking p{
+    color: #777;
+    font-size: 20px;
+}
+h5{
+    font-size: 32px;
+}
+.inner{
+   
+   padding:33.2px;
+    width: 30%;
+    float: left;
+    margin-right:5px;
+    margin-bottom:100px;
+    text-align: center;
+}
+
+.inner img{
+    
+    margin: 10px;
+    padding: 5px ;
+    width: 100%;
+    
+}
+/* map */
+.map{
+    background-color: aqua;
+    margin-top: 50px;
+    margin-left: 40px;
+
+}
+
+.map .text{
+    width: 48%;
+    float: left;
+    background-color: rgb(248, 247, 247);
+}
+
+.map .maps{
+    width: 50%;
+    float: right;
+    background-color: rgb(248, 247, 247);
+}
+.ul_maps ul li{
+    color:rgb(6, 6, 6);
+    list-style-type: none;
+}
+.map iframe{
+    width: 550px;
+    height: 350px;
+    margin-top: 74px;
+    margin-bottom: 74px;
+    margin-left:100px;
+}
+.map{
+        background-color: rgb(248, 247, 247);
+    margin-top: 50px;
+    
+   display: flex;
+    width: 100%;
+
+
+/* ===== Media Queries ===== */
+
+/* شاشات صغيرة - الموبايلات (حتى 480px) */
+@media (max-width: 480px) {
+    header {
+        height: auto;
+        padding: 50px 20px;
+    }
+
+    .itemh {
+        margin-top: 100px;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+        height: auto;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .putton button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .where, .ourlocation, .ourBak, .map {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .img_wher, .text, .imge, .inner, .map .text, .map .maps {
+        width: 90% !important;
+        margin: 10px 0;
+        float: none;
+    }
+
+    .map iframe {
+        width: 100%;
+        height: 250px;
+        margin: 20px 0;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    h4 {
+        font-size: 36px;
+    }
+
+    h5 {
+        font-size: 24px;
+    }
+
+    .Baking {
+        padding: 30px 10px;
+    }
+}
+
+/* شاشات متوسطة - التابلت (481px إلى 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+    header {
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .itemh {
+        margin-top: 150px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .putton button {
+        padding: 12px 25px;
+        font-size: 16px;
+    }
+
+    .where, .ourlocation, .ourBak, .map {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .img_wher, .text, .imge, .inner, .map .text, .map .maps {
+        width: 95%;
+        float: none;
+        margin: 10px 0;
+    }
+
+    .map iframe {
+        width: 100%;
+        height: 300px;
+        margin: 20px 0;
+    }
+
+    h3 {
+        font-size: 26px;
+    }
+
+    h4 {
+        font-size: 42px;
+    }
+
+    h5 {
+        font-size: 28px;
+    }
+
+    .Baking {
+        padding: 50px 20px;
+    }
+}
+
+/* شاشات كبيرة - أجهزة الديسكتوب (769px فما فوق) */
+@media (min-width: 769px) {
+    /* لا حاجة لتغيير شيء، التصميم الافتراضي موجود */
+}
